@@ -1,0 +1,30 @@
+{
+  "name": "github-profile-cards",
+  "version": "1.0.0",
+  "description": "Animated SVG cards for GitHub profile README",
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "preview": "node profile/preview.mjs"
+  },
+  "keywords": [
+    "github",
+    "profile",
+    "readme",
+    "svg",
+    "animated"
+  ],
+  "author": "Carlton Britto",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "0.33.4",
+    "simple-icons": "13.12.0",
+    "subset-font": "2.2.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

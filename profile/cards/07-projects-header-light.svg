@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="120" viewBox="0 0 1280 120" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <style><![CDATA[
+      
+      
+    @media (prefers-reduced-motion: reduce) {
+      .animated { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .square { opacity: 1 !important; }
+    }
+  
+    ]]></style>
+  </defs>
+  <rect width="1280" height="120" fill="#FBF3EC" rx="12"/>
+  <rect width="1280" height="120" fill="none" stroke="#EAD3CC" stroke-width="2" rx="12"/>
+  
+    <text x="630" y="70" font-family="JetBrains Mono, monospace" font-size="32" fill="#1E0B0C" text-anchor="middle" font-weight="bold">Featured Projects</text>
+    <text x="630" y="100" font-family="JetBrains Mono, monospace" font-size="14" fill="#7A5E5A" text-anchor="middle">Pinned repositories</text>
+  
+</svg>

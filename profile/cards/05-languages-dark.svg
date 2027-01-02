@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="630" height="320" viewBox="0 0 630 320" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <style><![CDATA[
+      
+    @keyframes scaleIn {
+      0% { opacity: 0; transform: scale(0); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+  
+      
+    @media (prefers-reduced-motion: reduce) {
+      .animated { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .square { opacity: 1 !important; }
+    }
+  
+    ]]></style>
+  </defs>
+  <rect width="630" height="320" fill="#140A0B" rx="12"/>
+  <rect width="630" height="320" fill="none" stroke="#2E1A1C" stroke-width="2" rx="12"/>
+  
+</svg>

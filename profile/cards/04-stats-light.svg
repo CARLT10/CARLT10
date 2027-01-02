@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="630" height="320" viewBox="0 0 630 320" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <style><![CDATA[
+      
+    @keyframes dropIn {
+      0% { opacity: 0; transform: translateY(100px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  
+      
+    @media (prefers-reduced-motion: reduce) {
+      .animated { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .square { opacity: 1 !important; }
+    }
+  
+    ]]></style>
+  </defs>
+  <rect width="630" height="320" fill="#FBF3EC" rx="12"/>
+  <rect width="630" height="320" fill="none" stroke="#EAD3CC" stroke-width="2" rx="12"/>
+  
+      <g>
+        <rect class="stat-block" x="65" y="280" width="60" height="-2" rx="2" fill="#F1E2DD" style="animation: dropIn 400ms cubic-bezier(0.34, 1.56, 0.64, 1) 0ms forwards; opacity: 0; transform: translateY(100px);"/>
+        <text x="95" y="315" font-family="JetBrains Mono, monospace" font-size="24" fill="#1E0B0C" text-anchor="middle" font-weight="bold">0</text>
+        <text x="95" y="340" font-family="JetBrains Mono, monospace" font-size="13" fill="#7A5E5A" text-anchor="middle">Commits</text>
+      </g>
+    
+      <g>
+        <rect class="stat-block" x="175" y="280" width="60" height="-2" rx="2" fill="#F1E2DD" style="animation: dropIn 400ms cubic-bezier(0.34, 1.56, 0.64, 1) 200ms forwards; opacity: 0; transform: translateY(100px);"/>
+        <text x="205" y="315" font-family="JetBrains Mono, monospace" font-size="24" fill="#1E0B0C" text-anchor="middle" font-weight="bold">0</text>
+        <text x="205" y="340" font-family="JetBrains Mono, monospace" font-size="13" fill="#7A5E5A" text-anchor="middle">Pull Requests</text>
+      </g>
+    
+      <g>
+        <rect class="stat-block" x="285" y="280" width="60" height="-2" rx="2" fill="#F1E2DD" style="animation: dropIn 400ms cubic-bezier(0.34, 1.56, 0.64, 1) 400ms forwards; opacity: 0; transform: translateY(100px);"/>
+        <text x="315" y="315" font-family="JetBrains Mono, monospace" font-size="24" fill="#1E0B0C" text-anchor="middle" font-weight="bold">0</text>
+        <text x="315" y="340" font-family="JetBrains Mono, monospace" font-size="13" fill="#7A5E5A" text-anchor="middle">Issues</text>
+      </g>
+    
+      <g>
+        <rect class="stat-block" x="395" y="280" width="60" height="-2" rx="2" fill="#F1E2DD" style="animation: dropIn 400ms cubic-bezier(0.34, 1.56, 0.64, 1) 600ms forwards; opacity: 0; transform: translateY(100px);"/>
+        <text x="425" y="315" font-family="JetBrains Mono, monospace" font-size="24" fill="#1E0B0C" text-anchor="middle" font-weight="bold">0</text>
+        <text x="425" y="340" font-family="JetBrains Mono, monospace" font-size="13" fill="#7A5E5A" text-anchor="middle">Stars</text>
+      </g>
+    
+      <g>
+        <rect class="stat-block" x="505" y="280" width="60" height="-2" rx="2" fill="#F1E2DD" style="animation: dropIn 400ms cubic-bezier(0.34, 1.56, 0.64, 1) 800ms forwards; opacity: 0; transform: translateY(100px);"/>
+        <text x="535" y="315" font-family="JetBrains Mono, monospace" font-size="24" fill="#1E0B0C" text-anchor="middle" font-weight="bold">0</text>
+        <text x="535" y="340" font-family="JetBrains Mono, monospace" font-size="13" fill="#7A5E5A" text-anchor="middle">Repos</text>
+      </g>
+    
+</svg>

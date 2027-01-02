@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="300" viewBox="0 0 1280 300" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <style><![CDATA[
+      
+    @keyframes slideIn {
+      0% { opacity: 0; transform: translateX(-20px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+  
+      
+    @media (prefers-reduced-motion: reduce) {
+      .animated { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .square { opacity: 1 !important; }
+    }
+  
+    ]]></style>
+  </defs>
+  <rect width="1280" height="300" fill="#140A0B" rx="12"/>
+  <rect width="1280" height="300" fill="none" stroke="#2E1A1C" stroke-width="2" rx="12"/>
+  
+      <g style="animation: slideIn 500ms ease-out 0ms forwards; opacity: 0;">
+        <circle cx="60" cy="62" r="5" fill="#FF5A5E"/>
+        <line x1="60" y1="67" x2="60" y2="107" stroke="#E1141A" stroke-width="2" stroke-dasharray="4,4"/>
+        <text x="110" y="66" font-family="JetBrains Mono, monospace" font-size="14" fill="#FBF3EC">2bd37c7</text>
+        <text x="190" y="66" font-family="JetBrains Mono, monospace" font-size="14" fill="#A98F8B">MCA Student | Aspiring Software Developer | Full-Stack Development &amp; AI/ML Enthu...</text>
+        <text x="1120" y="66" font-family="JetBrains Mono, monospace" font-size="12" fill="#A98F8B" opacity="0.7">2027-01-02</text>
+        <text x="110" y="42" font-family="JetBrains Mono, monospace" font-size="12" fill="#FF5A5E" font-weight="bold">(HEAD → main)</text>
+      </g>
+    
+      <g style="animation: slideIn 500ms ease-out 300ms forwards; opacity: 0;">
+        <circle cx="60" cy="122" r="5" fill="#FF5A5E"/>
+        <line x1="60" y1="127" x2="60" y2="167" stroke="#E1141A" stroke-width="2" stroke-dasharray="4,4"/>
+        <text x="110" y="126" font-family="JetBrains Mono, monospace" font-size="14" fill="#FBF3EC">-6e1628</text>
+        <text x="190" y="126" font-family="JetBrains Mono, monospace" font-size="14" fill="#A98F8B">Currently strengthening skills in Full-Stack Development, Python, AI and ML thro...</text>
+        <text x="1120" y="126" font-family="JetBrains Mono, monospace" font-size="12" fill="#A98F8B" opacity="0.7">2026-12-26</text>
+        
+      </g>
+    
+      <g style="animation: slideIn 500ms ease-out 600ms forwards; opacity: 0;">
+        <circle cx="60" cy="182" r="5" fill="#FF5A5E"/>
+        <line x1="60" y1="187" x2="60" y2="227" stroke="#E1141A" stroke-width="2" stroke-dasharray="4,4"/>
+        <text x="110" y="186" font-family="JetBrains Mono, monospace" font-size="14" fill="#FBF3EC">1f4fa51</text>
+        <text x="190" y="186" font-family="JetBrains Mono, monospace" font-size="14" fill="#A98F8B">I enjoy solving real-world problems, experimenting with new technologies, and tu...</text>
+        <text x="1120" y="186" font-family="JetBrains Mono, monospace" font-size="12" fill="#A98F8B" opacity="0.7">2026-12-19</text>
+        
+      </g>
+    
+      <g style="animation: slideIn 500ms ease-out 900ms forwards; opacity: 0;">
+        <circle cx="60" cy="242" r="5" fill="#FF5A5E"/>
+        
+        <text x="110" y="246" font-family="JetBrains Mono, monospace" font-size="14" fill="#FBF3EC">3df1c4c</text>
+        <text x="190" y="246" font-family="JetBrains Mono, monospace" font-size="14" fill="#A98F8B">Started: 2024</text>
+        <text x="1120" y="246" font-family="JetBrains Mono, monospace" font-size="12" fill="#A98F8B" opacity="0.7">2026-12-12</text>
+        
+      </g>
+    
+</svg>

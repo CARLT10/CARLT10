@@ -1,111 +1,145 @@
+# Hi, I'm Carlton 👋
+
+<!-- Animated SVG cards - updated daily -->
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · carlt10</sub></p>
-<h1>A Carlton Britto</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/01-header-dark.svg">
+    <img src="profile/cards/01-header-light.svg" width="100%" height="420" alt="Header card with avatar and name" style="max-width: 100%; height: auto;">
+  </picture>
 
-<p><a href="https://github.com/carlt10">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/179408253?v=4" width="180" alt="A Carlton Britto GitHub avatar" />
-</td>
-</tr>
-</table>
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · CSS · TypeScript · HTML</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>53 contributions · 25 active days</p></td>
-</tr>
-</table>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/02-about-dark.svg">
+    <img src="profile/cards/02-about-light.svg" width="100%" height="300" alt="About section as git log graph" style="max-width: 100%; height: auto;">
+  </picture>
 
-<h2>Proof at a glance</h2>
+</div>
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>53</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<div align="center">
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=carlt10"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=carlt10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179408253%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=carlt10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179408253%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="A Carlton Britto GitHub proof metrics" />
-</picture></a>
-</p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/03-stack-dark.svg">
+    <img src="profile/cards/03-stack-light.svg" width="100%" height="200" alt="Tech stack tiles" style="max-width: 100%; height: auto;">
+  </picture>
 
-<h2>Selected work</h2>
+</div>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=carlt10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179408253%3Fv%3D4&repos=carlt10%2Fsupermarket-navigator%2Ccarlt10%2FAICUF_Website&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=carlt10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179408253%3Fv%3D4&repos=carlt10%2Fsupermarket-navigator%2Ccarlt10%2FAICUF_Website&v=recruiter-projects-1&mode=dark" width="100%" alt="A Carlton Britto selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/CARLT10/supermarket-navigator">supermarket-navigator</a></h3>
-<p>A selected public project.</p>
-<p><sub>TypeScript · ⭐ 0 · 🍴 2</sub></p>
-<p><a href="https://github.com/CARLT10/supermarket-navigator">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/CARLT10/AICUF_Website">AICUF_Website</a></h3><p>A selected public project.</p><p><sub>CSS · ⭐ 0</sub></p></td>
-</tr>
-</table>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/04-stats-dark.svg">
+    <img src="profile/cards/04-stats-light.svg" width="49%" height="320" alt="Contribution stats" style="max-width: 100%; height: auto;">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/05-languages-dark.svg">
+    <img src="profile/cards/05-languages-light.svg" width="49%" height="320" alt="Language breakdown" style="max-width: 100%; height: auto;">
+  </picture>
 
-<h2>Technical toolkit</h2>
+</div>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=carlt10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179408253%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=carlt10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179408253%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="A Carlton Britto technology stack" />
-</picture>
-</p>
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>38% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>23% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>18% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>9% of public code</sub></td>
-</tr>
-</table>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/06-streak-dark.svg">
+    <img src="profile/cards/06-streak-light.svg" width="100%" height="400" alt="Contribution streak calendar" style="max-width: 100%; height: auto;">
+  </picture>
 
-<h2>Consistency signal</h2>
+</div>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=carlt10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179408253%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=carlt10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179408253%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="A Carlton Britto contribution activity" />
-</picture>
-</p>
+<div align="center">
 
-<hr />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/07-projects-header-dark.svg">
+    <img src="profile/cards/07-projects-header-light.svg" width="100%" height="120" alt="Projects section header" style="max-width: 100%; height: auto;">
+  </picture>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/carlt10">GitHub</a></td>
-</tr>
-</table>
+</div>
 
-<p align="center"><sub>A Carlton Britto · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=carlt10">GitSkins</a></sub></p>
+<div align="center">
+
+  <a href="https://github.com/CARLT10/supermarket-navigator">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-project-1-dark.svg">
+      <img src="profile/cards/08-project-1-light.svg" width="49%" height="280" alt="Project 1: Supermarket Navigator" style="max-width: 100%; height: auto;">
+    </picture>
+  </a>
+  <a href="https://github.com/CARLT10/aicuf-website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-project-2-dark.svg">
+      <img src="profile/cards/09-project-2-light.svg" width="49%" height="280" alt="Project 2: AICUF Website" style="max-width: 100%; height: auto;">
+    </picture>
+  </a>
+
+</div>
+
+<div align="center">
+
+  <a href="https://github.com/CARLT10/project-three">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/10-project-3-dark.svg">
+      <img src="profile/cards/10-project-3-light.svg" width="49%" height="280" alt="Project 3" style="max-width: 100%; height: auto;">
+    </picture>
+  </a>
+  <a href="https://github.com/CARLT10/project-four">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/11-project-4-dark.svg">
+      <img src="profile/cards/11-project-4-light.svg" width="49%" height="280" alt="Project 4" style="max-width: 100%; height: auto;">
+    </picture>
+  </a>
+
+</div>
+
+<div align="center">
+
+  <a href="https://github.com/CARLT10" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/12-link-github-dark.svg">
+      <img src="profile/cards/12-link-github-light.svg" width="49%" height="100" alt="GitHub" style="max-width: 100%; height: auto;">
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/carlton-britto-4b33a4313" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/13-link-linkedin-dark.svg">
+      <img src="profile/cards/13-link-linkedin-light.svg" width="49%" height="100" alt="LinkedIn" style="max-width: 100%; height: auto;">
+    </picture>
+  </a>
+
+</div>
+
+<div align="center">
+
+  <a href="https://www.instagram.com/carl10._.britto?fqnt=MWxvazNtMWZkYXgxaA==" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/14-link-instagram-dark.svg">
+      <img src="profile/cards/14-link-instagram-light.svg" width="49%" height="100" alt="Instagram" style="max-width: 100%; height: auto;">
+    </picture>
+  </a>
+  <a href="mailto:carlton@example.com" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/cards/15-link-email-dark.svg">
+      <img src="profile/cards/15-link-email-light.svg" width="49%" height="100" alt="Email" style="max-width: 100%; height: auto;">
+    </picture>
+  </a>
+
+</div>
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/16-footer-dark.svg">
+    <img src="profile/cards/16-footer-light.svg" width="100%" height="120" alt="Footer with git push animation" style="max-width: 100%; height: auto;">
+  </picture>
+
+</div>
+
+
+> ⚠️ **Note:** Currently using sample data. Add a `GITHUB_TOKEN` to the repository secrets to fetch real data.
+
+---
+
+<sub>Generated daily via GitHub Actions. Cards are animated SVGs — no JavaScript, works in README.</sub>

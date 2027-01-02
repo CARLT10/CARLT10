@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Cards Preview</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'JetBrains Mono', monospace;
+      background: #f5f5f5;
+      padding: 40px 20px;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+      padding: 40px;
+    }
+    h1 { text-align: center; margin-bottom: 30px; color: #1E0B0C; }
+    .theme-toggle {
+      display: block;
+      margin: 0 auto 40px;
+      padding: 12px 24px;
+      font-family: inherit;
+      font-size: 14px;
+      background: #1E0B0C;
+      color: #FBF3EC;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .theme-toggle:hover { background: #3a2526; }
+    .card-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .card-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .card {
+      border: 2px solid #EAD3CC;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #FBF3EC;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+    .card img { display: block; width: 100%; height: auto; }
+    .card.full { width: 100%; }
+    .card.half { width: calc(49% - 8px); min-width: 300px; }
+    .dark-mode body { background: #0a0505; }
+    .dark-mode .container { background: #140A0B; }
+    .dark-mode h1 { color: #FBF3EC; }
+    .dark-mode .theme-toggle { background: #FBF3EC; color: #140A0B; }
+    .dark-mode .theme-toggle:hover { background: #e8dcc8; }
+    .dark-mode .card { background: #140A0B; border-color: #2E1A1C; }
+    .legend { text-align: center; margin-top: 30px; color: #7A5E5A; font-size: 13px; }
+    .dark-mode .legend { color: #A98F8B; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>GitHub Profile Cards Preview</h1>
+    <button class="theme-toggle" onclick="toggleTheme()">Toggle Dark/Light Mode</button>
+    <div class="card-grid">
+      <div class="card full">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/01-header-dark.svg">
+          <img src="profile/cards/01-header-light.svg" alt="01-header" width="100%">
+        </picture>
+      </div>
+      <div class="card full">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/02-about-dark.svg">
+          <img src="profile/cards/02-about-light.svg" alt="02-about" width="100%">
+        </picture>
+      </div>
+      <div class="card full">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/03-stack-dark.svg">
+          <img src="profile/cards/03-stack-light.svg" alt="03-stack" width="100%">
+        </picture>
+      </div><div class="card-row">
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/04-stats-dark.svg">
+          <img src="profile/cards/04-stats-light.svg" alt="04-stats" width="49%">
+        </picture>
+      </div>
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/05-languages-dark.svg">
+          <img src="profile/cards/05-languages-light.svg" alt="05-languages" width="49%">
+        </picture>
+      </div></div>
+      <div class="card full">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/06-streak-dark.svg">
+          <img src="profile/cards/06-streak-light.svg" alt="06-streak" width="100%">
+        </picture>
+      </div><div class="card-row">
+      <div class="card full">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/07-projects-header-dark.svg">
+          <img src="profile/cards/07-projects-header-light.svg" alt="07-projects-header" width="100%">
+        </picture>
+      </div></div><div class="card-row">
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-project-1-dark.svg">
+          <img src="profile/cards/08-project-1-light.svg" alt="08-project-1" width="49%">
+        </picture>
+      </div>
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-project-2-dark.svg">
+          <img src="profile/cards/09-project-2-light.svg" alt="09-project-2" width="49%">
+        </picture>
+      </div></div><div class="card-row">
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/10-project-3-dark.svg">
+          <img src="profile/cards/10-project-3-light.svg" alt="10-project-3" width="49%">
+        </picture>
+      </div>
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/11-project-4-dark.svg">
+          <img src="profile/cards/11-project-4-light.svg" alt="11-project-4" width="49%">
+        </picture>
+      </div></div><div class="card-row">
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/12-link-github-dark.svg">
+          <img src="profile/cards/12-link-github-light.svg" alt="12-link-github" width="49%">
+        </picture>
+      </div>
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/13-link-linkedin-dark.svg">
+          <img src="profile/cards/13-link-linkedin-light.svg" alt="13-link-linkedin" width="49%">
+        </picture>
+      </div></div><div class="card-row">
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/14-link-instagram-dark.svg">
+          <img src="profile/cards/14-link-instagram-light.svg" alt="14-link-instagram" width="49%">
+        </picture>
+      </div>
+      <div class="card half">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/15-link-email-dark.svg">
+          <img src="profile/cards/15-link-email-light.svg" alt="15-link-email" width="49%">
+        </picture>
+      </div></div>
+      <div class="card full">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="profile/cards/16-footer-dark.svg">
+          <img src="profile/cards/16-footer-light.svg" alt="16-footer" width="100%">
+        </picture>
+      </div>
+    </div>
+    <p class="legend">Cards animate on load. Enable "Reduce motion" in OS settings to disable animations.</p>
+  </div>
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark-mode');
+    }
+    // Check for prefers-reduced-motion
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.body.classList.add('reduced-motion');
+    }
+  </script>
+</body>
+</html>

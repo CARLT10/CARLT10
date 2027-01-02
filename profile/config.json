@@ -1,0 +1,78 @@
+{
+  "username": "CARLT10",
+  "headerName": "Carlton",
+  "role": "AI Engineer",
+  "location": "Bengaluru, India",
+  "about": [
+    "MCA Student | Aspiring Software Developer | Full-Stack Development & AI/ML Enthusiast",
+    "Currently strengthening skills in Full-Stack Development, Python, AI and ML through hands-on projects",
+    "I enjoy solving real-world problems, experimenting with new technologies, and turning ideas into functional applications",
+    "Started: 2024"
+  ],
+  "stack": [
+    "Python",
+    "C",
+    "Java",
+    "JavaScript",
+    "Django",
+    "React",
+    "Tailwind",
+    "Docker",
+    "AWS",
+    "Azure",
+    "NLP",
+    "ML"
+  ],
+  "projects": [
+    {
+      "name": "Supermarket Navigator",
+      "url": "https://github.com/CARLT10/supermarket-navigator",
+      "description": "AI-based Smart Product Assistance and Indoor Navigation System",
+      "language": "TypeScript",
+      "tags": ["AI", "Navigation", "TypeScript"]
+    },
+    {
+      "name": "AICUF Website",
+      "url": "https://github.com/CARLT10/aicuf-website",
+      "description": "Website development demonstrating frontend experience",
+      "language": "CSS",
+      "tags": ["Frontend", "Web", "CSS"]
+    },
+    {
+      "name": "Project Three",
+      "url": "https://github.com/CARLT10/project-three",
+      "description": "A brief description of your third project",
+      "language": "Python",
+      "tags": ["Python", "Backend", "API"]
+    },
+    {
+      "name": "Project Four",
+      "url": "https://github.com/CARLT10/project-four",
+      "description": "A brief description of your fourth project",
+      "language": "JavaScript",
+      "tags": ["JavaScript", "Full-Stack", "React"]
+    }
+  ],
+  "links": {
+    "instagram": "https://www.instagram.com/carl10._.britto?fqnt=MWxvazNtMWZkYXgxaA==",
+    "github": "https://github.com/CARLT10",
+    "linkedin": "https://www.linkedin.com/in/carlton-britto-4b33a4313",
+    "email": "mailto:carlton@example.com"
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
